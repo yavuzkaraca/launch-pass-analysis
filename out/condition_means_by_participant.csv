@@ -1,0 +1,181 @@
+"featureBias","soundBias","vp","launch","launch_percent","datN"
+"Launch Consistent","Launch Consistent","1",0.979166666666667,97.9166666666667,48
+"Neutral","Launch Consistent","1",0.765957446808511,76.5957446808511,47
+"Pass Consistent","Launch Consistent","1",0.125,12.5,48
+"Launch Consistent","No Sound","1",0.6875,68.75,48
+"Neutral","No Sound","1",0.229166666666667,22.9166666666667,48
+"Pass Consistent","No Sound","1",0,0,48
+"Launch Consistent","Pass Consistent","1",0.625,62.5,48
+"Neutral","Pass Consistent","1",0.229166666666667,22.9166666666667,48
+"Pass Consistent","Pass Consistent","1",0,0,48
+"Launch Consistent","Launch Consistent","2",0.979166666666667,97.9166666666667,48
+"Neutral","Launch Consistent","2",0.583333333333333,58.3333333333333,48
+"Pass Consistent","Launch Consistent","2",0.0625,6.25,48
+"Launch Consistent","No Sound","2",1,100,48
+"Neutral","No Sound","2",0.229166666666667,22.9166666666667,48
+"Pass Consistent","No Sound","2",0,0,48
+"Launch Consistent","Pass Consistent","2",0.958333333333333,95.8333333333333,48
+"Neutral","Pass Consistent","2",0.3125,31.25,48
+"Pass Consistent","Pass Consistent","2",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Launch Consistent","3",1,100,48
+"Neutral","Launch Consistent","3",0.604166666666667,60.4166666666667,48
+"Pass Consistent","Launch Consistent","3",0,0,48
+"Launch Consistent","No Sound","3",1,100,48
+"Neutral","No Sound","3",0.375,37.5,48
+"Pass Consistent","No Sound","3",0,0,48
+"Launch Consistent","Pass Consistent","3",1,100,48
+"Neutral","Pass Consistent","3",0.395833333333333,39.5833333333333,48
+"Pass Consistent","Pass Consistent","3",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Launch Consistent","4",1,100,48
+"Neutral","Launch Consistent","4",0.645833333333333,64.5833333333333,48
+"Pass Consistent","Launch Consistent","4",0.127659574468085,12.7659574468085,47
+"Launch Consistent","No Sound","4",0.8125,81.25,48
+"Neutral","No Sound","4",0.125,12.5,48
+"Pass Consistent","No Sound","4",0,0,47
+"Launch Consistent","Pass Consistent","4",0.851063829787234,85.1063829787234,47
+"Neutral","Pass Consistent","4",0.0416666666666667,4.16666666666667,48
+"Pass Consistent","Pass Consistent","4",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Launch Consistent","5",1,100,48
+"Neutral","Launch Consistent","5",0.645833333333333,64.5833333333333,48
+"Pass Consistent","Launch Consistent","5",0,0,47
+"Launch Consistent","No Sound","5",0.895833333333333,89.5833333333333,48
+"Neutral","No Sound","5",0.375,37.5,48
+"Pass Consistent","No Sound","5",0,0,48
+"Launch Consistent","Pass Consistent","5",0.957446808510638,95.7446808510638,47
+"Neutral","Pass Consistent","5",0.354166666666667,35.4166666666667,48
+"Pass Consistent","Pass Consistent","5",0,0,48
+"Launch Consistent","Launch Consistent","6",0.916666666666667,91.6666666666667,48
+"Neutral","Launch Consistent","6",0.479166666666667,47.9166666666667,48
+"Pass Consistent","Launch Consistent","6",0.0625,6.25,48
+"Launch Consistent","No Sound","6",0.854166666666667,85.4166666666667,48
+"Neutral","No Sound","6",0.0208333333333333,2.08333333333333,48
+"Pass Consistent","No Sound","6",0,0,48
+"Launch Consistent","Pass Consistent","6",0.708333333333333,70.8333333333333,48
+"Neutral","Pass Consistent","6",0.0416666666666667,4.16666666666667,48
+"Pass Consistent","Pass Consistent","6",0,0,48
+"Launch Consistent","Launch Consistent","7",0.958333333333333,95.8333333333333,48
+"Neutral","Launch Consistent","7",0.666666666666667,66.6666666666667,48
+"Pass Consistent","Launch Consistent","7",0.208333333333333,20.8333333333333,48
+"Launch Consistent","No Sound","7",0.9375,93.75,48
+"Neutral","No Sound","7",0.297872340425532,29.7872340425532,47
+"Pass Consistent","No Sound","7",0,0,48
+"Launch Consistent","Pass Consistent","7",0.9375,93.75,48
+"Neutral","Pass Consistent","7",0.333333333333333,33.3333333333333,48
+"Pass Consistent","Pass Consistent","7",0,0,48
+"Launch Consistent","Launch Consistent","8",0.979166666666667,97.9166666666667,48
+"Neutral","Launch Consistent","8",0.708333333333333,70.8333333333333,48
+"Pass Consistent","Launch Consistent","8",0,0,48
+"Launch Consistent","No Sound","8",0.958333333333333,95.8333333333333,48
+"Neutral","No Sound","8",0.479166666666667,47.9166666666667,48
+"Pass Consistent","No Sound","8",0,0,48
+"Launch Consistent","Pass Consistent","8",0.979166666666667,97.9166666666667,48
+"Neutral","Pass Consistent","8",0.5,50,48
+"Pass Consistent","Pass Consistent","8",0,0,48
+"Launch Consistent","Launch Consistent","9",0.958333333333333,95.8333333333333,48
+"Neutral","Launch Consistent","9",0.4375,43.75,48
+"Pass Consistent","Launch Consistent","9",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","No Sound","9",0.895833333333333,89.5833333333333,48
+"Neutral","No Sound","9",0.0625,6.25,48
+"Pass Consistent","No Sound","9",0,0,48
+"Launch Consistent","Pass Consistent","9",0.833333333333333,83.3333333333333,48
+"Neutral","Pass Consistent","9",0.145833333333333,14.5833333333333,48
+"Pass Consistent","Pass Consistent","9",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Launch Consistent","10",0.875,87.5,48
+"Neutral","Launch Consistent","10",0.3125,31.25,48
+"Pass Consistent","Launch Consistent","10",0,0,48
+"Launch Consistent","No Sound","10",0.895833333333333,89.5833333333333,48
+"Neutral","No Sound","10",0.0833333333333333,8.33333333333333,48
+"Pass Consistent","No Sound","10",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Pass Consistent","10",0.979166666666667,97.9166666666667,48
+"Neutral","Pass Consistent","10",0.0833333333333333,8.33333333333333,48
+"Pass Consistent","Pass Consistent","10",0.0212765957446809,2.12765957446809,47
+"Launch Consistent","Launch Consistent","11",0.979166666666667,97.9166666666667,48
+"Neutral","Launch Consistent","11",0.826086956521739,82.6086956521739,46
+"Pass Consistent","Launch Consistent","11",0.0833333333333333,8.33333333333333,48
+"Launch Consistent","No Sound","11",0.979166666666667,97.9166666666667,48
+"Neutral","No Sound","11",0.645833333333333,64.5833333333333,48
+"Pass Consistent","No Sound","11",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Pass Consistent","11",0.916666666666667,91.6666666666667,48
+"Neutral","Pass Consistent","11",0.645833333333333,64.5833333333333,48
+"Pass Consistent","Pass Consistent","11",0,0,48
+"Launch Consistent","Launch Consistent","12",0.979166666666667,97.9166666666667,48
+"Neutral","Launch Consistent","12",0.5625,56.25,48
+"Pass Consistent","Launch Consistent","12",0.0416666666666667,4.16666666666667,48
+"Launch Consistent","No Sound","12",0.958333333333333,95.8333333333333,48
+"Neutral","No Sound","12",0.125,12.5,48
+"Pass Consistent","No Sound","12",0,0,48
+"Launch Consistent","Pass Consistent","12",0.875,87.5,48
+"Neutral","Pass Consistent","12",0.145833333333333,14.5833333333333,48
+"Pass Consistent","Pass Consistent","12",0,0,48
+"Launch Consistent","Launch Consistent","13",0.875,87.5,48
+"Neutral","Launch Consistent","13",0.3125,31.25,48
+"Pass Consistent","Launch Consistent","13",0.0638297872340425,6.38297872340426,47
+"Launch Consistent","No Sound","13",0.936170212765957,93.6170212765958,47
+"Neutral","No Sound","13",0.0625,6.25,48
+"Pass Consistent","No Sound","13",0.0416666666666667,4.16666666666667,48
+"Launch Consistent","Pass Consistent","13",0.875,87.5,48
+"Neutral","Pass Consistent","13",0.104166666666667,10.4166666666667,48
+"Pass Consistent","Pass Consistent","13",0.0425531914893617,4.25531914893617,47
+"Launch Consistent","Launch Consistent","14",0.958333333333333,95.8333333333333,48
+"Neutral","Launch Consistent","14",0.729166666666667,72.9166666666667,48
+"Pass Consistent","Launch Consistent","14",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","No Sound","14",0.8125,81.25,48
+"Neutral","No Sound","14",0.0208333333333333,2.08333333333333,48
+"Pass Consistent","No Sound","14",0.0212765957446809,2.12765957446809,47
+"Launch Consistent","Pass Consistent","14",0.916666666666667,91.6666666666667,48
+"Neutral","Pass Consistent","14",0.0208333333333333,2.08333333333333,48
+"Pass Consistent","Pass Consistent","14",0,0,48
+"Launch Consistent","Launch Consistent","16",0.958333333333333,95.8333333333333,48
+"Neutral","Launch Consistent","16",0.208333333333333,20.8333333333333,48
+"Pass Consistent","Launch Consistent","16",0.0625,6.25,48
+"Launch Consistent","No Sound","16",0.9375,93.75,48
+"Neutral","No Sound","16",0,0,48
+"Pass Consistent","No Sound","16",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Pass Consistent","16",0.958333333333333,95.8333333333333,48
+"Neutral","Pass Consistent","16",0.0833333333333333,8.33333333333333,48
+"Pass Consistent","Pass Consistent","16",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","Launch Consistent","17",0.979166666666667,97.9166666666667,48
+"Neutral","Launch Consistent","17",0.5,50,48
+"Pass Consistent","Launch Consistent","17",0.125,12.5,48
+"Launch Consistent","No Sound","17",1,100,48
+"Neutral","No Sound","17",0.1875,18.75,48
+"Pass Consistent","No Sound","17",0.0416666666666667,4.16666666666667,48
+"Launch Consistent","Pass Consistent","17",1,100,48
+"Neutral","Pass Consistent","17",0.333333333333333,33.3333333333333,48
+"Pass Consistent","Pass Consistent","17",0.0212765957446809,2.12765957446809,47
+"Launch Consistent","Launch Consistent","18",0.958333333333333,95.8333333333333,48
+"Neutral","Launch Consistent","18",0.1875,18.75,48
+"Pass Consistent","Launch Consistent","18",0,0,48
+"Launch Consistent","No Sound","18",0.91304347826087,91.304347826087,46
+"Neutral","No Sound","18",0.0638297872340425,6.38297872340426,47
+"Pass Consistent","No Sound","18",0,0,47
+"Launch Consistent","Pass Consistent","18",0.916666666666667,91.6666666666667,48
+"Neutral","Pass Consistent","18",0.0208333333333333,2.08333333333333,48
+"Pass Consistent","Pass Consistent","18",0,0,48
+"Launch Consistent","Launch Consistent","19",0.916666666666667,91.6666666666667,48
+"Neutral","Launch Consistent","19",0.777777777777778,77.7777777777778,45
+"Pass Consistent","Launch Consistent","19",0.0232558139534884,2.32558139534884,43
+"Launch Consistent","No Sound","19",0.956521739130435,95.6521739130435,46
+"Neutral","No Sound","19",0.108695652173913,10.8695652173913,46
+"Pass Consistent","No Sound","19",0,0,47
+"Launch Consistent","Pass Consistent","19",0.978723404255319,97.8723404255319,47
+"Neutral","Pass Consistent","19",0.0930232558139535,9.30232558139535,43
+"Pass Consistent","Pass Consistent","19",0.0212765957446809,2.12765957446809,47
+"Launch Consistent","Launch Consistent","20",1,100,48
+"Neutral","Launch Consistent","20",0.5,50,48
+"Pass Consistent","Launch Consistent","20",0.0208333333333333,2.08333333333333,48
+"Launch Consistent","No Sound","20",0.8125,81.25,48
+"Neutral","No Sound","20",0.0851063829787234,8.51063829787234,47
+"Pass Consistent","No Sound","20",0,0,48
+"Launch Consistent","Pass Consistent","20",0.854166666666667,85.4166666666667,48
+"Neutral","Pass Consistent","20",0.104166666666667,10.4166666666667,48
+"Pass Consistent","Pass Consistent","20",0.0625,6.25,48
+"Launch Consistent","Launch Consistent","21",1,100,48
+"Neutral","Launch Consistent","21",0.645833333333333,64.5833333333333,48
+"Pass Consistent","Launch Consistent","21",0,0,48
+"Launch Consistent","No Sound","21",0.979166666666667,97.9166666666667,48
+"Neutral","No Sound","21",0.3125,31.25,48
+"Pass Consistent","No Sound","21",0,0,48
+"Launch Consistent","Pass Consistent","21",0.958333333333333,95.8333333333333,48
+"Neutral","Pass Consistent","21",0.25,25,48
+"Pass Consistent","Pass Consistent","21",0.0208333333333333,2.08333333333333,48

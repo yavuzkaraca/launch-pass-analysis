@@ -1,0 +1,4 @@
+"Effect","F","p","Partial eta^2"
+"soundBias",63.427,"< .001",0.288
+"featureBias",486.538,"< .001",0.92
+"soundBias:featureBias",53.174,"< .001",0.272
