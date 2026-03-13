@@ -1,5 +1,5 @@
 # ==============================================================================
-# Analysis pcSound
+# Analysis Launch or Pass Experiment
 # ==============================================================================
 
 rm(list = ls(all = TRUE))
@@ -124,6 +124,12 @@ dat$startFeature <- factor(
   dat$startFeature,
   levels = c(1, 2),
   labels = c("outer_turquoise", "outer_orange")
+)
+
+dat$overlap <- factor(
+  dat$overlap,
+  levels = c(1, 2),
+  labels = c("behind_middle", "in_front_of_middle")
 )
 
 # ------------------------------------------------------------------------------
@@ -298,17 +304,29 @@ start_feature_table <- aggregate(launch_percent ~ startFeature * vp, data = dat,
 
 print(start_feature_table)
 
-anova_res <- ezANOVA(
+overlap_table <- aggregate(launch_percent ~ overlap * vp, data = dat, FUN = mean) %>%
+  group_by(overlap) %>%
+  summarise(
+    Launch_mean = mean(launch_percent),
+    Launch_sd = sd(launch_percent),
+    .groups = "drop"
+  )
+
+print(overlap_table)
+
+anova_controls_extended <- ezANOVA(
   data = dat,
   dv = launch_percent,
   wid = vp,
-  within = .(direction, startFeature),
-  type = 3,
+  within = .(direction, startFeature, overlap),
   detailed = TRUE
 )
 
-anova_table_control <- make_clean_anova_table(anova_res$ANOVA, effect_size = "ges")
-print(anova_table_control)
+anova_table_controls_extended <- make_clean_anova_table(
+  anova_controls_extended$ANOVA,
+  effect_size = "ges"
+)
+print(anova_table_controls_extended)
 
 
 # ------------------------------------------------------------------------------
