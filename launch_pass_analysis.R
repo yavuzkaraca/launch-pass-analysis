@@ -370,7 +370,6 @@ if (!dir.exists(out_dir)) {
   dir.create(out_dir)
 }
 
-write.csv(dat, file.path(out_dir, "cleaned_trial_data.csv"), row.names = FALSE)
 write.csv(datMean, file.path(out_dir, "condition_means_by_participant.csv"), row.names = FALSE)
 write.csv(datMeanSound, file.path(out_dir, "sound_means_by_participant.csv"), row.names = FALSE)
 write.csv(datMeanFeature, file.path(out_dir, "feature_means_by_participant.csv"), row.names = FALSE)
