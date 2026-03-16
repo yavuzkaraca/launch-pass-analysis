@@ -160,7 +160,6 @@ cat("SD of participant mean RT:", reaction_mean_sd, "\n")
 
 # ------------------------------------------------------------------------------
 # Cell means per participant: featureBias x soundBias
-# This matches your Python logic, but now in R
 # ------------------------------------------------------------------------------
 datMean <- aggregate(launch ~ featureBias * soundBias * vp, data = dat, FUN = mean)
 datMean$launch_percent <- datMean$launch * 100
